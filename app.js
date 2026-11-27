@@ -30,7 +30,7 @@
   // Preguntas que NO aparecen en el formulario de cada área (debe coincidir con la API de formularios).
   const CAMPOS_QUITADOS = {
     intensivos: ['fecha_nacimiento', 'historia', 'presion'],
-    intermedios: ['fecha_nacimiento', 'historia', 'presion'],
+    intermedios: ['fecha_nacimiento', 'historia'], // presión arterial sí se pide (obligatoria)
     emergencia: ['servicio']
   };
   const NOMBRES_DIA = ['lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo'];
